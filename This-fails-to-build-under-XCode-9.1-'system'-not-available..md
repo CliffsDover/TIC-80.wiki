@@ -3,7 +3,7 @@ This appears to be a common problem - apparently we're supposed to use the posix
 Hopefully I'll have time to dig into this at some point.
 
 CliffsDover:
-There is some workarounds such as
+There is workaround such as
 [https://github.com/holzschu/ios_system](https://github.com/holzschu/ios_system)
 
 Besides, @brunophilipe updated this version to a newer one.
